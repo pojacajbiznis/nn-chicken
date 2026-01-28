@@ -1,0 +1,290 @@
+{
+    "item_0": {
+        "key": "pileci-obrok",
+        "name": "Pileći obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902d064b6c62ee7dd113466",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "2x-crunchy-chicken-wrap",
+        "name": "2x Crunchy chicken wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef181c0a709b44148da7",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "crunchy-chicken-wrap",
+        "name": "Crunchy chicken wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902efb806e418131b082c04",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "pileci-stapici-obrok",
+        "name": "Pileći štapići obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f1c0b6c62ee7dd1136b8",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "crunchy-cheese-wrap-+-coca-cola-0.3l",
+        "name": "Crunchy cheese wrap + Coca Cola 0.3l",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pileci-wrap",
+        "name": "Pileći wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902f1ff1c0a709b44148dea",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "pileci-obrok-+-coca-cola-0.3l",
+        "name": "Pileći obrok + Coca Cola 0.3l",
+        "img": "https://imageproxy.wolt.com/assets/6902d064b6c62ee7dd113466",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "pileci-obrok",
+        "name": "Pileći obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f01a06e418131b082c09",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "punjena-piletina-obrok",
+        "name": "Punjena piletina obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f340b6c62ee7dd1136dc",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "pileci-obrok",
+        "name": "Pileći obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902d064b6c62ee7dd113466",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "2x-crunchy-chicken-wrap",
+        "name": "2x Crunchy chicken wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef181c0a709b44148da7",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "crunchy-cheese-wrap-+-coca-cola-0.3l",
+        "name": "Crunchy cheese wrap + Coca Cola 0.3l",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "pileci-obrok-+-coca-cola-0.3l",
+        "name": "Pileći obrok + Coca Cola 0.3l",
+        "img": "https://imageproxy.wolt.com/assets/6902d064b6c62ee7dd113466",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "crunchy-batacici-600g",
+        "name": "Crunchy batačići 600g",
+        "img": "https://imageproxy.wolt.com/assets/6902f37af33550e8454daeb9",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "crunchy-batacici-1kg",
+        "name": "Crunchy batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/6902f38de7591afc6a70c761",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "crunchy-sweet-chili-batacici-600g",
+        "name": "Crunchy sweet chili batačići 600g",
+        "img": "https://imageproxy.wolt.com/assets/6902f3b0e7591afc6a70c762",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "crunchy-sweet-chili-batacici-1kg",
+        "name": "Crunchy sweet chili batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/6902f44a07c2e8f454679915",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "beli-luk-parmezan-batacici-1kg",
+        "name": "Beli luk Parmezan batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/6902f46c07c2e8f454679918",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "beli-luk-parmezan-batacici-600g",
+        "name": "Beli luk Parmezan batačići 600g",
+        "img": "https://imageproxy.wolt.com/assets/6902f46c07c2e8f454679918",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "bbq-batacici-1kg",
+        "name": "BBQ batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/6902f48df33550e8454daeba",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "bbq-batacici-600g",
+        "name": "BBQ batačići 600g",
+        "img": "https://imageproxy.wolt.com/assets/6902f48df33550e8454daeba",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "crunchy-chicken-wrap",
+        "name": "Crunchy chicken wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902efb806e418131b082c04",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "crunchy-cheese-wrap",
+        "name": "Crunchy cheese wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902ef73e7591afc6a70c75b",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "crunchy-chicken-burger",
+        "name": "Crunchy chicken burger",
+        "img": "https://imageproxy.wolt.com/assets/688327a4494117b965bfd97f",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "pileci-obrok",
+        "name": "Pileći obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f01a06e418131b082c09",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "pileci-stapici-obrok",
+        "name": "Pileći štapići obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f1c0b6c62ee7dd1136b8",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "pileci-wrap",
+        "name": "Pileći wrap",
+        "img": "https://imageproxy.wolt.com/assets/6902f1ff1c0a709b44148dea",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "punjena-piletina-obrok",
+        "name": "Punjena piletina obrok",
+        "img": "https://imageproxy.wolt.com/assets/6902f340b6c62ee7dd1136dc",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "nn-batacici-300g",
+        "name": "NN batačići 300g",
+        "img": "https://imageproxy.wolt.com/assets/6903325606e418131b084d01",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "nn-batacici-600g",
+        "name": "NN batačiči 600g",
+        "img": "https://imageproxy.wolt.com/assets/6903326506e418131b084d90",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "nn-batacici-1kg",
+        "name": "NN batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/6903327bb6c62ee7dd115a49",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "nn-batacici-sweet-chili-300g",
+        "name": "NN batačići sweet chili 300g",
+        "img": "https://imageproxy.wolt.com/assets/690332b3b6c62ee7dd115a7a",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "nn-sweet-chili-batacici-600g",
+        "name": "NN sweet chili batačići 600g",
+        "img": "https://imageproxy.wolt.com/assets/690332c7b6c62ee7dd115a7e",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "nn-sweet-chili-batacici-1kg",
+        "name": "NN sweet chili batačići 1kg",
+        "img": "https://imageproxy.wolt.com/assets/690332d6b6c62ee7dd115a9d",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "pohovano-belo-u-lepinji",
+        "name": "Pohovano belo u lepinji",
+        "img": "https://imageproxy.wolt.com/assets/69032ca6e7591afc6a70c8a4",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "crunchy-box-1",
+        "name": "Crunchy box 1",
+        "img": "https://imageproxy.wolt.com/assets/69033362b4591974909887d7",
+        "desc": ""
+    },
+    "item_41": {
+        "key": "juneci-burger",
+        "name": "Juneći burger",
+        "img": "https://imageproxy.wolt.com/assets/690333f406e418131b08513a",
+        "desc": ""
+    },
+    "item_42": {
+        "key": "pomfrit",
+        "name": "Pomfrit",
+        "img": "https://imageproxy.wolt.com/assets/68832da1da7ee28431e7a976",
+        "desc": ""
+    },
+    "item_43": {
+        "key": "coca-cola-0.33l",
+        "name": "Coca cola 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/6903363007c2e8f454679b4b",
+        "desc": ""
+    },
+    "item_44": {
+        "key": "coca-cola-zero-0.33l",
+        "name": "Coca cola Zero 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/6903364f07c2e8f454679b63",
+        "desc": ""
+    },
+    "item_45": {
+        "key": "sprite-0.33l",
+        "name": "Sprite 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/6903366307c2e8f454679b65",
+        "desc": ""
+    },
+    "item_46": {
+        "key": "fanta-0.33l",
+        "name": "Fanta 0.33l",
+        "img": "https://imageproxy.wolt.com/assets/6903367507c2e8f454679b68",
+        "desc": ""
+    },
+    "item_47": {
+        "key": "rosa-0.5l",
+        "name": "Rosa 0.5l",
+        "img": "https://imageproxy.wolt.com/assets/690336a907c2e8f454679b73",
+        "desc": ""
+    }
+}

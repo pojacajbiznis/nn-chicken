@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NN CHICKEN | Najbolja Piletina u Nišu</title>
+    <meta name="description"
+        content="NN Chicken Niš - Hrskava piletina, wrapovi i burgeri koji će vas oduševiti. Probajte našu tajnu recepturu.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="nn-chicken-logo.jpg" alt="NN Chicken Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#featured">Izdvojeno</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container hero-content">
+            <h1>HRSKAVA.<br>SOČNA.<br><span>SAVRŠENA.</span></h1>
+            <p>Otkrijte zašto smo prvi izbor za ljubitelje piletine. Sveža, začinjena i uvek vruća.</p>
+            <a href="#menu" class="btn">Pogledaj Meni</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Sve</button>
+                <button class="filter-btn" data-filter="obroci">Obroci</button>
+                <button class="filter-btn" data-filter="wrapovi">Wrapovi</button>
+                <button class="filter-btn" data-filter="batacici">Batačići</button>
+                <button class="filter-btn" data-filter="burgeri">Burgeri</button>
+                <button class="filter-btn" data-filter="pice">Piće</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Obroci -->
+                <div class="menu-card" data-category="obroci">
+                    <img src="img/pileci-obrok.webp" alt="Pileći obrok" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći obrok</h3>
+                        <p class="menu-desc">Sočni fileti piletine sa dodatkom po izboru.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="obroci">
+                    <img src="img/pileci-stapici-obrok.webp" alt="Pileći štapići" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Pileći štapići obrok</h3>
+                        <p class="menu-desc">Hrskavi spolja, mekani unutra.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="obroci">
+                    <img src="img/punjena-piletina-obrok.webp" alt="Punjena piletina" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Punjena piletina obrok</h3>
+                        <p class="menu-desc">Piletina punjena sirom i šunkom.</p>
+                    </div>
+                </div>
+
+                <!-- Wrapovi -->
+                <div class="menu-card" data-category="wrapovi">
+                    <img src="img/crunchy-chicken-wrap.webp" alt="Crunchy Wrap" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Crunchy chicken wrap</h3>
+                        <p class="menu-desc">Hrskava piletina u tortilji sa povrćem.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="wrapovi">
+                    <img src="img/crunchy-cheese-wrap.webp" alt="Cheese Wrap" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Crunchy cheese wrap</h3>
+                        <p class="menu-desc">Mix piletine i topljenog sira.</p>
+                    </div>
+                </div>
+
+                <!-- Batačići -->
+                <div class="menu-card" data-category="batacici">
+                    <img src="img/nn-batacici-600g.webp" alt="NN Batačići" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">NN batačići 600g</h3>
+                        <p class="menu-desc">Naš potpis. Savršeno marinirani.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="batacici">
+                    <img src="img/bbq-batacici-600g.webp" alt="BBQ Batačići" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">BBQ batačići 600g</h3>
+                        <p class="menu-desc">U aromatičnom BBQ sosu.</p>
+                    </div>
+                </div>
+
+                <!-- Burgeri -->
+                <div class="menu-card" data-category="burgeri">
+                    <img src="img/crunchy-chicken-burger.webp" alt="Chicken Burger" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Crunchy chicken burger</h3>
+                        <p class="menu-desc">Hrskava piletina u mekanoj zemički.</p>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="burgeri">
+                    <img src="img/juneci-burger.webp" alt="Juneći Burger" class="menu-img">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Juneći burger</h3>
+                        <p class="menu-desc">Za ljubitelje vrhunske junetine.</p>
+                    </div>
+                </div>
+
+                <!-- Pice -->
+                <div class="menu-card" data-category="pice">
+                    <img src="img/coca-cola-0.33l.webp" alt="Coca Cola" class="menu-img"
+                        style="height: 15rem; object-fit: contain;">
+                    <div class="menu-content">
+                        <h3 class="menu-title">Coca Cola 0.33l</h3>
+                        <p class="menu-desc">Osveži se.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naruči Piletinu Online</h2>
+            <p>Najbolja hrskava piletina u Nišu na Vašoj adresi.</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/en/srb/nis/restaurant/nn-chicken" target="_blank"
+                    class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://misterd.rs/place/n-n-chicken-dostava" target="_blank" class="btn-delivery misterd-bg">
+                    <i class="fas fa-car"></i> Naruči na Mister D
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured fade-in" id="featured">
+        <div class="container">
+            <h2>Izdvojeno</h2>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slider" id="featured-slider">
+                        <!-- Slide 1 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/crunchy-box-1.webp" alt="Crunchy Box" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>Crunchy Box 1</h3>
+                                    <p>Savršena kombinacija za gladne. Sve što volite u jednoj kutiji.</p>
+                                    <a href="#menu" class="btn">Naruči Box</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/nn-batacici-1kg.webp" alt="NN Batačići" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>NN Specijalitet</h3>
+                                    <p>Kilogram čistog uživanja. Idealno za deljenje sa društvom.</p>
+                                    <a href="#menu" class="btn">Prouči Ponudu</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="slide">
+                            <div class="slide-content">
+                                <img src="img/pohovano-belo-u-lepinji.webp" alt="Pohovano belo" class="slide-img">
+                                <div class="slide-info">
+                                    <h3>Belo u Lepinji</h3>
+                                    <p>Sočno pohovano belo meso u uvek svežoj domaćoj lepinji.</p>
+                                    <a href="#menu" class="btn">Probaj</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <button class="nav-btn" id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <button class="nav-btn" id="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Gde nas naći?</h2>
+                    <p style="margin-bottom: 2rem;">Vrhunska piletina je uvek blizu vas.</p>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Božidarčeva 9, Niš</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p><a href="tel:0665055060">066 5055 060</a></p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Pon - Čet: 09:00 - 23:00<br>Pet - Ned: 09:00 - 00:00</p>
+                    </div>
+                </div>
+                <div class="map-box">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2902.5!2d21.898!3d43.3123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b11d0fe6a1d9%3A0x58bdfd2e7b4895ba!2sN.+N.+Chicken!5e0!3m2!1sen!2srs!4v1700000000000"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="footer-logo">
+                        <img src="nn-chicken-logo.jpg" alt="NN Chicken Logo">
+                    </a>
+                    <p>Mesto gde hrskavost dobija novu dimenziju. Najbolja piletina u Nišu.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/nn_chicken.nis/?hl=en" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Linkovi</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#featured">Izdvojeno</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/en/srb/nis/restaurant/nn-chicken" target="_blank">Wolt</a></li>
+                        <li><a href="https://misterd.rs/place/n-n-chicken-dostava" target="_blank">Mister D</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NN CHICKEN Niš. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Slider
+        const slider = document.getElementById('featured-slider');
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-slide');
+        const nextBtn = document.getElementById('next-slide');
+        let currentSlide = 0;
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlider();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            updateSlider();
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>
